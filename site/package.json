@@ -23,7 +23,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@fullhuman/postcss-purgecss": "^8.0.0",
+    "@fullhuman/postcss-purgecss": "^9.1.0",
     "autoprefixer": "^10.7.0",
     "cssnano": "^9.9.0",
     "hugo-extended": "^0.170.1",
