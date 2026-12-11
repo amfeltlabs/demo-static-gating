@@ -24,9 +24,9 @@
   "license": "MIT",
   "dependencies": {
     "@fullhuman/postcss-purgecss": "^8.0.0",
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "cssnano": "^9.9.0",
-    "hugo-extended": "^0.170.1",
+    "hugo-extended": "^0.171.2",
     "postcss-cli": "^12.0.0"
   }
 }
